@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0D5C63"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="#F6F2E9" stroke-opacity="0.22" stroke-width="1.5"/>
+  <!-- Stylized minimal walrus head + twin tusks -->
+  <ellipse cx="32" cy="28" rx="16" ry="13" fill="#F6F2E9"/>
+  <circle cx="26" cy="24" r="2.2" fill="#0D5C63"/>
+  <circle cx="38" cy="24" r="2.2" fill="#0D5C63"/>
+  <ellipse cx="27" cy="32" rx="6.5" ry="4.5" fill="#E8DFCE"/>
+  <ellipse cx="37" cy="32" rx="6.5" ry="4.5" fill="#E8DFCE"/>
+  <path d="M24 35.5 L22.5 49.5 C22.4 51.2 25.4 51.4 25.8 49.5 L27.6 36 Z" fill="#FDFBF7"/>
+  <path d="M40 35.5 L41.5 49.5 C41.6 51.2 38.6 51.4 38.2 49.5 L36.4 36 Z" fill="#FDFBF7"/>
+  <circle cx="32" cy="29.5" r="2.3" fill="#C8523A"/>
+</svg>

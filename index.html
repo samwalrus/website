@@ -1,281 +1,1089 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<!-- 2020-06-18 Thu 22:50 -->
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Dr Samuel R Neaves</title>
-<meta name="generator" content="Org mode" />
-<meta name="author" content="Sam Neaves" />
-<style type="text/css">
- <!--/*--><![CDATA[/*><!--*/
-  .title  { text-align: center;
-             margin-bottom: .2em; }
-  .subtitle { text-align: center;
-              font-size: medium;
-              font-weight: bold;
-              margin-top:0; }
-  .todo   { font-family: monospace; color: red; }
-  .done   { font-family: monospace; color: green; }
-  .priority { font-family: monospace; color: orange; }
-  .tag    { background-color: #eee; font-family: monospace;
-            padding: 2px; font-size: 80%; font-weight: normal; }
-  .timestamp { color: #bebebe; }
-  .timestamp-kwd { color: #5f9ea0; }
-  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
-  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
-  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
-  .underline { text-decoration: underline; }
-  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
-  p.verse { margin-left: 3%; }
-  pre {
-    border: 1px solid #ccc;
-    box-shadow: 3px 3px 3px #eee;
-    padding: 8pt;
-    font-family: monospace;
-    overflow: auto;
-    margin: 1.2em;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Samuel R. Neaves (Sam Neaves) — Computational Genomics &amp; Neurosymbolic AI</title>
+  <meta name="description" content="Personal website of Dr. Samuel R. (Sam) Neaves — Computational Genomics Scientist, Bioinformatics Methods Developer, UK DRI Postdoctoral Researcher at Cardiff University (ex-Novo Nordisk, ex-ALSPAC), and creator of Playing With Prolog." />
+  <meta name="author" content="Dr. Samuel R. Neaves" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0d5c63" />
+  <link rel="canonical" href="https://samwalrus.github.io/website/" />
+  <meta property="og:title" content="Dr. Samuel R. Neaves — Computational Genomics &amp; Neurosymbolic AI" />
+  <meta property="og:description" content="Interpretable machine learning, causal genetics, Mendelian randomisation, single-cell genomics, interactive research software, UK DRI contributions, and Playing With Prolog." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://samwalrus.github.io/website/" />
+  <meta property="og:site_name" content="Dr. Samuel R. Neaves" />
+  <meta property="og:image" content="https://samwalrus.github.io/website/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Dr. Samuel R. Neaves — Computational Genomics & Neurosymbolic AI personal website with interactive causal research sandbox" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dr. Samuel R. Neaves — Computational Genomics &amp; Neurosymbolic AI" />
+  <meta name="twitter:description" content="Interpretable ML, causal genetics, single-cell genomics, interactive GitHub Pages tools, UK DRI research, and Playing With Prolog." />
+  <meta name="twitter:image" content="https://samwalrus.github.io/website/og-image.png" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://samwalrus.github.io/website/#website",
+        "url": "https://samwalrus.github.io/website/",
+        "name": "Dr. Samuel R. Neaves",
+        "description": "Personal website, interactive research tools, UK DRI contributions, and publications of Dr. Samuel R. (Sam) Neaves."
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://samwalrus.github.io/website/#profilepage",
+        "url": "https://samwalrus.github.io/website/",
+        "name": "Dr. Samuel R. Neaves — Computational Genomics & Neurosymbolic AI",
+        "isPartOf": { "@id": "https://samwalrus.github.io/website/#website" },
+        "mainEntity": { "@id": "https://samwalrus.github.io/website/#person" },
+        "dateModified": "2026-12-22"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://samwalrus.github.io/website/#person",
+        "name": "Samuel R. Neaves",
+        "alternateName": ["Sam Neaves", "Samuel Neaves", "Dr Samuel Neaves", "samwalrus"],
+        "honorificPrefix": "Dr",
+        "url": "https://samwalrus.github.io/website/",
+        "email": "mailto:sam.neaves@gmail.com",
+        "identifier": "https://orcid.org/0000-0002-4064-3794",
+        "jobTitle": "Computational Genomics Scientist & Postdoctoral Researcher",
+        "worksFor": [
+          { "@type": "Organization", "name": "UK Dementia Research Institute" },
+          { "@type": "Organization", "name": "Cardiff University" }
+        ],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "King's College London" },
+          { "@type": "CollegeOrUniversity", "name": "University of Bristol" },
+          { "@type": "CollegeOrUniversity", "name": "Bournemouth University" }
+        ],
+        "knowsAbout": [
+          "Computational Genomics",
+          "Bioinformatics",
+          "Neurosymbolic AI",
+          "Inductive Logic Programming",
+          "Mendelian Randomisation",
+          "Single-Cell RNA-seq",
+          "Subgroup Discovery",
+          "Statistical Genetics",
+          "Nextflow",
+          "Prolog"
+        ],
+        "sameAs": [
+          "https://github.com/samwalrus",
+          "https://scholar.google.com/citations?user=gHcC7dQAAAAJ&hl=en",
+          "https://orcid.org/0000-0002-4064-3794",
+          "https://www.youtube.com/c/PlayingWithProlog",
+          "https://www.instagram.com/tulip_walrus/"
+        ]
+      }
+    ]
   }
-  pre.src {
-    position: relative;
-    overflow: visible;
-    padding-top: 1.2em;
-  }
-  pre.src:before {
-    display: none;
-    position: absolute;
-    background-color: white;
-    top: -10px;
-    right: 10px;
-    padding: 3px;
-    border: 1px solid black;
-  }
-  pre.src:hover:before { display: inline;}
-  /* Languages per Org manual */
-  pre.src-asymptote:before { content: 'Asymptote'; }
-  pre.src-awk:before { content: 'Awk'; }
-  pre.src-C:before { content: 'C'; }
-  /* pre.src-C++ doesn't work in CSS */
-  pre.src-clojure:before { content: 'Clojure'; }
-  pre.src-css:before { content: 'CSS'; }
-  pre.src-D:before { content: 'D'; }
-  pre.src-ditaa:before { content: 'ditaa'; }
-  pre.src-dot:before { content: 'Graphviz'; }
-  pre.src-calc:before { content: 'Emacs Calc'; }
-  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
-  pre.src-fortran:before { content: 'Fortran'; }
-  pre.src-gnuplot:before { content: 'gnuplot'; }
-  pre.src-haskell:before { content: 'Haskell'; }
-  pre.src-hledger:before { content: 'hledger'; }
-  pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'Javascript'; }
-  pre.src-latex:before { content: 'LaTeX'; }
-  pre.src-ledger:before { content: 'Ledger'; }
-  pre.src-lisp:before { content: 'Lisp'; }
-  pre.src-lilypond:before { content: 'Lilypond'; }
-  pre.src-lua:before { content: 'Lua'; }
-  pre.src-matlab:before { content: 'MATLAB'; }
-  pre.src-mscgen:before { content: 'Mscgen'; }
-  pre.src-ocaml:before { content: 'Objective Caml'; }
-  pre.src-octave:before { content: 'Octave'; }
-  pre.src-org:before { content: 'Org mode'; }
-  pre.src-oz:before { content: 'OZ'; }
-  pre.src-plantuml:before { content: 'Plantuml'; }
-  pre.src-processing:before { content: 'Processing.js'; }
-  pre.src-python:before { content: 'Python'; }
-  pre.src-R:before { content: 'R'; }
-  pre.src-ruby:before { content: 'Ruby'; }
-  pre.src-sass:before { content: 'Sass'; }
-  pre.src-scheme:before { content: 'Scheme'; }
-  pre.src-screen:before { content: 'Gnu Screen'; }
-  pre.src-sed:before { content: 'Sed'; }
-  pre.src-sh:before { content: 'shell'; }
-  pre.src-sql:before { content: 'SQL'; }
-  pre.src-sqlite:before { content: 'SQLite'; }
-  /* additional languages in org.el's org-babel-load-languages alist */
-  pre.src-forth:before { content: 'Forth'; }
-  pre.src-io:before { content: 'IO'; }
-  pre.src-J:before { content: 'J'; }
-  pre.src-makefile:before { content: 'Makefile'; }
-  pre.src-maxima:before { content: 'Maxima'; }
-  pre.src-perl:before { content: 'Perl'; }
-  pre.src-picolisp:before { content: 'Pico Lisp'; }
-  pre.src-scala:before { content: 'Scala'; }
-  pre.src-shell:before { content: 'Shell Script'; }
-  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
-  /* additional language identifiers per "defun org-babel-execute"
-       in ob-*.el */
-  pre.src-cpp:before  { content: 'C++'; }
-  pre.src-abc:before  { content: 'ABC'; }
-  pre.src-coq:before  { content: 'Coq'; }
-  pre.src-groovy:before  { content: 'Groovy'; }
-  /* additional language identifiers from org-babel-shell-names in
-     ob-shell.el: ob-shell is the only babel language using a lambda to put
-     the execution function name together. */
-  pre.src-bash:before  { content: 'bash'; }
-  pre.src-csh:before  { content: 'csh'; }
-  pre.src-ash:before  { content: 'ash'; }
-  pre.src-dash:before  { content: 'dash'; }
-  pre.src-ksh:before  { content: 'ksh'; }
-  pre.src-mksh:before  { content: 'mksh'; }
-  pre.src-posh:before  { content: 'posh'; }
-  /* Additional Emacs modes also supported by the LaTeX listings package */
-  pre.src-ada:before { content: 'Ada'; }
-  pre.src-asm:before { content: 'Assembler'; }
-  pre.src-caml:before { content: 'Caml'; }
-  pre.src-delphi:before { content: 'Delphi'; }
-  pre.src-html:before { content: 'HTML'; }
-  pre.src-idl:before { content: 'IDL'; }
-  pre.src-mercury:before { content: 'Mercury'; }
-  pre.src-metapost:before { content: 'MetaPost'; }
-  pre.src-modula-2:before { content: 'Modula-2'; }
-  pre.src-pascal:before { content: 'Pascal'; }
-  pre.src-ps:before { content: 'PostScript'; }
-  pre.src-prolog:before { content: 'Prolog'; }
-  pre.src-simula:before { content: 'Simula'; }
-  pre.src-tcl:before { content: 'tcl'; }
-  pre.src-tex:before { content: 'TeX'; }
-  pre.src-plain-tex:before { content: 'Plain TeX'; }
-  pre.src-verilog:before { content: 'Verilog'; }
-  pre.src-vhdl:before { content: 'VHDL'; }
-  pre.src-xml:before { content: 'XML'; }
-  pre.src-nxml:before { content: 'XML'; }
-  /* add a generic configuration mode; LaTeX export needs an additional
-     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
-  pre.src-conf:before { content: 'Configuration File'; }
-
-  table { border-collapse:collapse; }
-  caption.t-above { caption-side: top; }
-  caption.t-bottom { caption-side: bottom; }
-  td, th { vertical-align:top;  }
-  th.org-right  { text-align: center;  }
-  th.org-left   { text-align: center;   }
-  th.org-center { text-align: center; }
-  td.org-right  { text-align: right;  }
-  td.org-left   { text-align: left;   }
-  td.org-center { text-align: center; }
-  dt { font-weight: bold; }
-  .footpara { display: inline; }
-  .footdef  { margin-bottom: 1em; }
-  .figure { padding: 1em; }
-  .figure p { text-align: center; }
-  .inlinetask {
-    padding: 10px;
-    border: 2px solid gray;
-    margin: 10px;
-    background: #ffffcc;
-  }
-  #org-div-home-and-up
-   { text-align: right; font-size: 70%; white-space: nowrap; }
-  textarea { overflow-x: auto; }
-  .linenr { font-size: smaller }
-  .code-highlighted { background-color: #ffff00; }
-  .org-info-js_info-navigation { border-style: none; }
-  #org-info-js_console-label
-    { font-size: 10px; font-weight: bold; white-space: nowrap; }
-  .org-info-js_search-highlight
-    { background-color: #ffff00; color: #000000; font-weight: bold; }
-  .org-svg { width: 90%; }
-  /*]]>*/-->
-</style>
-<link rel="stylesheet" type="text/css" href="https://gongzhitaao.org/orgcss/org.css"/>
-<script type="text/javascript">
-/*
-@licstart  The following is the entire license notice for the
-JavaScript code in this tag.
-
-Copyright (C) 2012-2018 Free Software Foundation, Inc.
-
-The JavaScript code in this tag is free software: you can
-redistribute it and/or modify it under the terms of the GNU
-General Public License (GNU GPL) as published by the Free Software
-Foundation, either version 3 of the License, or (at your option)
-any later version.  The code is distributed WITHOUT ANY WARRANTY;
-without even the implied warranty of MERCHANTABILITY or FITNESS
-FOR A PARTICULAR PURPOSE.  See the GNU GPL for more details.
-
-As additional permission under GNU GPL version 3 section 7, you
-may distribute non-source (e.g., minimized or compacted) forms of
-that code without the copy of the GNU GPL normally required by
-section 4, provided you include this license notice and a URL
-through which recipients can access the Corresponding Source.
-
-
-@licend  The above is the entire license notice
-for the JavaScript code in this tag.
-*/
-<!--/*--><![CDATA[/*><!--*/
- function CodeHighlightOn(elem, id)
- {
-   var target = document.getElementById(id);
-   if(null != target) {
-     elem.cacheClassElem = elem.className;
-     elem.cacheClassTarget = target.className;
-     target.className = "code-highlighted";
-     elem.className   = "code-highlighted";
-   }
- }
- function CodeHighlightOff(elem, id)
- {
-   var target = document.getElementById(id);
-   if(elem.cacheClassElem)
-     elem.className = elem.cacheClassElem;
-   if(elem.cacheClassTarget)
-     target.className = elem.cacheClassTarget;
- }
-/*]]>*///-->
-</script>
+  </script>
 </head>
 <body>
-<div id="content">
-<h1 class="title">Dr Samuel R Neaves</h1>
-<div id="table-of-contents">
-<h2>Table of Contents</h2>
-<div id="text-table-of-contents">
-<ul>
-<li><a href="#orgd19b78e">1. About</a></li>
-<li><a href="#org9acba9b">2. Science</a></li>
-<li><a href="#orgf0afe11">3. Walruses</a></li>
-</ul>
-</div>
-</div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<div id="outline-container-orgd19b78e" class="outline-2">
-<h2 id="orgd19b78e"><span class="section-number-2">1</span> About</h2>
-<div class="outline-text-2" id="text-1">
-<ul class="org-ul">
-<li>MRC IEU University of Bristol</li>
-</ul>
-</div>
-</div>
+  <!-- ====================================================================
+       Sticky Editorial Masthead
+       ==================================================================== -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="brand" href="#top" aria-label="Dr. Samuel R. Neaves home">
+        <img class="brand-mark" src="favicon.svg" alt="" width="30" height="30" />
+        <span class="brand-name">Sam Neaves</span>
+        <span class="brand-tag">samwalrus</span>
+      </a>
 
-<div id="outline-container-org9acba9b" class="outline-2">
-<h2 id="org9acba9b"><span class="section-number-2">2</span> Science</h2>
-<div class="outline-text-2" id="text-2">
-<ul class="org-ul">
-<li>Epidemiology</li>
-<li>Bioinformatics</li>
-<li>Logic programming</li>
-<li>Machine Learning</li>
-</ul>
-</div>
-</div>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#demos">Interactive Tools</a>
+        <a href="#ukdri">UK DRI</a>
+        <a href="#repositories">Repositories</a>
+        <a href="#publications">Research</a>
+        <a href="#career">Experience</a>
+        <a href="#personal">Beyond the Lab</a>
+      </nav>
 
-<div id="outline-container-orgf0afe11" class="outline-2">
-<h2 id="orgf0afe11"><span class="section-number-2">3</span> Walruses</h2>
-<div class="outline-text-2" id="text-3">
-<p>
-<iframe width="440" height="335" src="https://www.youtube.com/embed/OjA36WMaGq4" frameborder="0" allowfullscreen></iframe>
-</p>
-</div>
-</div>
-</div>
-<div id="postamble" class="status">
-<p class="author">Author: Sam Neaves</p>
-<p class="date">Created: 2020-06-18 Thu 22:50</p>
-<p class="validation"><a href="http://validator.w3.org/check?uri=referer">Validate</a></p>
-</div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="open-cmd" type="button" aria-label="Open quick jump palette">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="cmd-key-hint">Jump</span>
+          <kbd class="cmd-key-hint">⌘K</kbd>
+        </button>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span class="cmd-key-hint" id="theme-label">Night</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#demos">01 · Interactive Tools</a>
+      <a href="#ukdri">02 · UK DRI Contributions</a>
+      <a href="#repositories">03 · GitHub Archive</a>
+      <a href="#publications">04 · Published Research</a>
+      <a href="#career">05 · Experience &amp; Teaching</a>
+      <a href="#personal">06 · Beyond the Lab</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         Hero — Editorial Introduction + Live Neurosymbolic Bio-Lab
+         ==================================================================== -->
+    <section class="hero" id="top">
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+      <div class="hero-bg-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Dr. Samuel R. Neaves &middot; Computational Genomics &amp; AI
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="accent-underline">interpretable</span> algorithms so complex biology <em>explains itself.</em>
+          </h1>
+
+          <p class="hero-lead">
+            I am a <strong>computational genomics scientist</strong> and <strong>bioinformatics methods developer</strong> working at the intersection of <strong>neurosymbolic AI</strong>, <strong>causal genetics</strong>, <strong>single-cell transcriptomics</strong>, and <strong>scalable NGS workflows</strong> — turning noisy, high-dimensional omics into transparent rules and causal hypotheses.
+          </p>
+
+          <div class="provenance-strip" aria-label="Institutional background">
+            <span class="prov-pill current"><span class="dot"></span>UK DRI · Cardiff University</span>
+            <span class="prov-pill">ex-Novo Nordisk</span>
+            <span class="prov-pill">ex-ALSPAC · Bristol</span>
+            <span class="prov-pill">PhD · King’s College London</span>
+          </div>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#demos">
+              Explore Live Demos
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="#publications">Published Research</a>
+            <a class="btn btn-secondary" href="https://github.com/samwalrus?tab=repositories" target="_blank" rel="noopener">GitHub Repos ↗</a>
+          </div>
+
+          <div class="social-micro" aria-label="Quick profile links">
+            <a href="https://scholar.google.com/citations?user=gHcC7dQAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+            <span>&middot;</span>
+            <a href="https://orcid.org/0000-0002-4064-3794" target="_blank" rel="noopener">ORCID 0000-0002-4064-3794 ↗</a>
+            <span>&middot;</span>
+            <a href="https://www.youtube.com/c/PlayingWithProlog" target="_blank" rel="noopener">Playing With Prolog ↗</a>
+            <span>&middot;</span>
+            <a href="https://www.instagram.com/tulip_walrus/" target="_blank" rel="noopener">@tulip_walrus ↗</a>
+            <span>&middot;</span>
+            <button class="text-copy" type="button" data-copy="sam.neaves@gmail.com">Copy email</button>
+          </div>
+        </div>
+
+        <!-- Live Interactive Neurosymbolic Bio-Lab Widget -->
+        <aside class="lab-widget" aria-label="Interactive Research Sandbox">
+          <div class="lab-header">
+            <div class="lab-title-group">
+              <div class="lab-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="lab-label">Live Research Sandbox</span>
+            </div>
+            <div class="lab-tabs" role="tablist" aria-label="Sandbox modules">
+              <button class="lab-tab active" role="tab" aria-selected="true" data-lab-tab="mr" type="button">Causal MR</button>
+              <button class="lab-tab" role="tab" aria-selected="false" data-lab-tab="prolog" type="button">Prolog ↔ English</button>
+              <button class="lab-tab" role="tab" aria-selected="false" data-lab-tab="simpson" type="button">Simpson Flip</button>
+            </div>
+          </div>
+
+          <div class="lab-body">
+            <!-- Panel 1: Interactive MR Causal DAG & Logic Rules -->
+            <div class="lab-panel active" id="lab-mr" role="tabpanel">
+              <p class="lab-intro">Toggle Mendelian Randomisation assumptions to inspect identifiability and causal remediation:</p>
+
+              <div class="dag-stage">
+                <svg class="dag-svg" viewBox="0 0 420 156" role="img" aria-label="Mendelian Randomisation causal directed acyclic graph">
+                  <defs>
+                    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent)"/>
+                    </marker>
+                    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ink-muted)"/>
+                    </marker>
+                    <marker id="arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--coral)"/>
+                    </marker>
+                  </defs>
+
+                  <!-- Confounder U -->
+                  <g class="dag-node" id="node-u">
+                    <rect x="242" y="10" width="96" height="32" rx="8"/>
+                    <text x="290" y="25" text-anchor="middle">Confounder U</text>
+                    <text class="node-sub" x="290" y="36" text-anchor="middle">unmeasured</text>
+                  </g>
+
+                  <!-- Pop Stratification -->
+                  <g class="dag-node dim" id="node-pop">
+                    <rect x="74" y="10" width="108" height="32" rx="8"/>
+                    <text x="128" y="25" text-anchor="middle">Fine Ancestry</text>
+                    <text class="node-sub" x="128" y="36" text-anchor="middle">stratification</text>
+                  </g>
+
+                  <!-- Instrument G -->
+                  <g class="dag-node" id="node-g">
+                    <rect x="14" y="92" width="96" height="38" rx="9"/>
+                    <text x="62" y="109" text-anchor="middle">Variant G</text>
+                    <text class="node-sub" x="62" y="122" text-anchor="middle">cis-eQTL SNP</text>
+                  </g>
+
+                  <!-- Exposure X -->
+                  <g class="dag-node" id="node-x">
+                    <rect x="162" y="92" width="96" height="38" rx="9"/>
+                    <text x="210" y="109" text-anchor="middle">Target X</text>
+                    <text class="node-sub" x="210" y="122" text-anchor="middle">expression</text>
+                  </g>
+
+                  <!-- Outcome Y -->
+                  <g class="dag-node" id="node-y">
+                    <rect x="310" y="92" width="96" height="38" rx="9"/>
+                    <text x="358" y="109" text-anchor="middle">Disease Y</text>
+                    <text class="node-sub" x="358" y="122" text-anchor="middle">AD / PD risk</text>
+                  </g>
+
+                  <!-- U -> X, U -> Y -->
+                  <path class="dag-edge confound" d="M 272 42 L 222 90" marker-end="url(#arr-muted)"/>
+                  <path class="dag-edge confound" d="M 308 42 L 352 90" marker-end="url(#arr-muted)"/>
+
+                  <!-- G -> X (Relevance) -->
+                  <path class="dag-edge" id="edge-gx" d="M 110 111 L 158 111" marker-end="url(#arr-teal)"/>
+
+                  <!-- X -> Y (Causal effect) -->
+                  <path class="dag-edge" id="edge-xy" d="M 258 111 L 306 111" marker-end="url(#arr-teal)"/>
+
+                  <!-- Pleiotropy G -> Y -->
+                  <path class="dag-edge violation dim" id="edge-pleio" d="M 62 130 Q 210 162 352 132" marker-end="url(#arr-coral)"/>
+
+                  <!-- Population stratification Pop -> G & Pop -> Y -->
+                  <path class="dag-edge violation dim" id="edge-pop-g" d="M 105 42 L 68 90" marker-end="url(#arr-coral)"/>
+                  <path class="dag-edge violation dim" id="edge-pop-y" d="M 164 42 Q 248 64 334 90" marker-end="url(#arr-coral)"/>
+                </svg>
+              </div>
+
+              <div class="toggle-chips">
+                <button class="toggle-chip is-good" id="mr-toggle-rel" type="button" aria-pressed="true">
+                  <span class="chip-indicator"></span>Strong eQTL (G → X)
+                </button>
+                <button class="toggle-chip" id="mr-toggle-pleio" type="button" aria-pressed="false">
+                  <span class="chip-indicator"></span>Pleiotropy (G ⇢ Y)
+                </button>
+                <button class="toggle-chip" id="mr-toggle-pop" type="button" aria-pressed="false">
+                  <span class="chip-indicator"></span>Recent Pop. Structure
+                </button>
+              </div>
+
+              <div class="prolog-readout" id="mr-prolog" aria-live="polite"></div>
+
+              <div class="lab-verdict">
+                <span class="verdict-badge ok" id="mr-badge">IDENTIFIABLE</span>
+                <span id="mr-remediation">IVW + coloc PP4 + Steiger directionality aligned.</span>
+              </div>
+            </div>
+
+            <!-- Panel 2: Prolog <-> Logical English AST Compiler -->
+            <div class="lab-panel" id="lab-prolog" role="tabpanel">
+              <p class="lab-intro">Hover or tap any predicate to trace the shared AST between executable Prolog and Logical English:</p>
+
+              <div class="rule-picker" role="group" aria-label="Select biological rule">
+                <button class="rule-btn active" data-rule="gocam" type="button">GO-CAM Immune (OR 4.27)</button>
+                <button class="rule-btn" data-rule="softbias" type="button">FACE Druggable Lens</button>
+                <button class="rule-btn" data-rule="reactome" type="button">Reactome Pengine</button>
+              </div>
+
+              <div class="compiler-box">
+                <div class="compiler-pane prolog-pane">
+                  <div class="pane-kicker">
+                    <span>Executable Prolog Clause</span>
+                    <span id="rule-source-tag">gocam-sd</span>
+                  </div>
+                  <div id="prolog-code-slot"></div>
+                </div>
+
+                <div class="compiler-pane english-pane">
+                  <div class="pane-kicker">
+                    <span>Deterministic Logical English</span>
+                    <span>shared AST</span>
+                  </div>
+                  <div id="english-text-slot"></div>
+                </div>
+              </div>
+
+              <div class="lab-verdict">
+                <span class="verdict-badge ok" id="rule-metric">Unseen-donor OR = 4.27</span>
+                <a id="rule-link" href="https://samwalrus.github.io/gocam-sd/" target="_blank" rel="noopener">Open full interactive explorer ↗</a>
+              </div>
+            </div>
+
+            <!-- Panel 3: Live Simpson's Paradox Flip -->
+            <div class="lab-panel" id="lab-simpson" role="tabpanel">
+              <p class="lab-intro">When pooled regression disagrees with every subpopulation — the core diagnostic behind <code>simpson-emm</code>:</p>
+
+              <div class="simpson-controls">
+                <div class="segmented" role="group" aria-label="Regression view">
+                  <button class="active" id="simp-pooled" type="button">Pooled OLS (Naive)</button>
+                  <button id="simp-strat" type="button">Stratified EMM</button>
+                </div>
+                <span class="verdict-badge warn" id="simp-badge">Pooled β = −0.082</span>
+              </div>
+
+              <div class="simpson-stage">
+                <svg viewBox="0 0 380 176" role="img" aria-label="Interactive Simpson's Paradox scatter plot">
+                  <!-- Axes -->
+                  <line x1="38" y1="152" x2="364" y2="152" stroke="var(--rule-strong)" stroke-width="1.2"/>
+                  <line x1="38" y1="14" x2="38" y2="152" stroke="var(--rule-strong)" stroke-width="1.2"/>
+                  <text x="200" y="170" text-anchor="middle" fill="var(--ink-muted)" font-size="9.5" font-family="var(--font-mono)">Exposure X (e.g. bill_length_mm)</text>
+                  <text x="14" y="84" text-anchor="middle" fill="var(--ink-muted)" font-size="9.5" font-family="var(--font-mono)" transform="rotate(-90 14 84)">Outcome Y</text>
+
+                  <!-- Data points (3 strata with positive within-slope, negative pooled slope) -->
+                  <g id="simp-dots-layer"></g>
+
+                  <!-- Pooled line (negative slope) -->
+                  <line id="simp-line-pooled" class="simpson-line" x1="56" y1="42" x2="344" y2="128" stroke="var(--coral)" stroke-width="3" stroke-dasharray="6 4"/>
+
+                  <!-- Stratified lines (all positive slopes!) -->
+                  <g id="simp-lines-strat" class="simpson-line" style="opacity:0.12">
+                    <line x1="62" y1="68" x2="148" y2="28" stroke="#0d5c63" stroke-width="2.8"/>
+                    <line x1="152" y1="112" x2="246" y2="66" stroke="#c8523a" stroke-width="2.8"/>
+                    <line x1="250" y1="142" x2="342" y2="96" stroke="#a8761f" stroke-width="2.8"/>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="lab-verdict">
+                <span id="simp-caption">Pooled OLS reports a misleading negative trend across hidden strata.</span>
+                <a href="https://samwalrus.github.io/simpson-emm/" target="_blank" rel="noopener">Try simpson-emm in browser ↗</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         01. Interactive Research & Live Browser Apps
+         ==================================================================== -->
+    <section class="section" id="demos">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">01 / Interactive Research Software</div>
+            <h2 class="section-title">Methods you can inspect &amp; run in your browser</h2>
+            <p class="section-desc">
+              My recent methodological projects pair Python/Prolog packages and reproducible manuscripts with zero-install interactive explorers — so biologists, statisticians, and reviewers can stress-test every claim firsthand.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="https://github.com/samwalrus?tab=repositories" target="_blank" rel="noopener">All 41 GitHub Repos ↗</a>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Featured 1: haplokernel -->
+          <article class="demo-card featured reveal" data-accent="teal">
+            <div>
+              <div class="demo-card-top">
+                <div class="demo-motif" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 5c4 0 4 14 8 14s4-14 8-14"/><path d="M4 19c4 0 4-14 8-14s4 14 8 14" opacity="0.55"/></svg>
+                </div>
+                <span class="pill-badge live">Live Explorer · 2026</span>
+              </div>
+              <span class="demo-repo-slug">samwalrus/haplokernel</span>
+              <h3>Structured Haplotype Spectrum Kernels for GWAS &amp; Mendelian Randomisation</h3>
+              <p>
+                Tunable recombination-clock haplotype kernels (<code>HSK</code>) that isolate recent, fine-scale population structure missed by common-SNP PCA — cutting null MR false-positive rates from 57.2% down to 5.8% at biobank-scale near-linear <code>O(N^1.04)</code> complexity.
+              </p>
+            </div>
+            <div>
+              <div class="metric-strip">
+                <span class="metric-chip">97.7% of true ARG oracle</span>
+                <span class="metric-chip">50k diploids in 18.8s</span>
+                <span class="metric-chip">1000G + HGDP 22 autosomes</span>
+              </div>
+              <div class="card-links" style="margin-top:14px;">
+                <a class="card-link primary" href="https://samwalrus.github.io/haplokernel/" target="_blank" rel="noopener">Launch Interactive App ↗</a>
+                <a class="card-link" href="https://samwalrus.github.io/haplokernel/manuscript.pdf" target="_blank" rel="noopener">Manuscript PDF</a>
+                <a class="card-link" href="https://github.com/samwalrus/haplokernel" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 2: simpson-emm -->
+          <article class="demo-card featured reveal" data-accent="coral">
+            <div>
+              <div class="demo-card-top">
+                <div class="demo-motif" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 17 10 11"/><path d="M10 15 16 9"/><path d="M14 13 20 7"/><path d="M4 7 20 17" stroke-dasharray="3 3" opacity="0.65"/></svg>
+                </div>
+                <span class="pill-badge live">Live App + CSV Upload · 2026</span>
+              </div>
+              <span class="demo-repo-slug">samwalrus/simpson-emm</span>
+              <h3>Exceptional Model Mining as a Calibrated Diagnostic for Simpson’s Paradox</h3>
+              <p>
+                A Python package, CLI, and 100% client-side web tool that detects Simpson sign reversals and Good–Mittal amalgamation distortions — even across multi-level confounders or symbolic attribute conjunctions — calibrated via simultaneous Rademacher multiplier bootstraps.
+              </p>
+            </div>
+            <div>
+              <div class="metric-strip">
+                <span class="metric-chip">0.0%–0.6% null FPR</span>
+                <span class="metric-chip">Exact paired Wald Q_Shift</span>
+                <span class="metric-chip">Zero-server browser engine</span>
+              </div>
+              <div class="card-links" style="margin-top:14px;">
+                <a class="card-link primary" href="https://samwalrus.github.io/simpson-emm/" target="_blank" rel="noopener">Try on Your CSV ↗</a>
+                <a class="card-link" href="https://github.com/samwalrus/simpson-emm" target="_blank" rel="noopener">GitHub &amp; Paper</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3: soft-bias-sd -->
+          <article class="demo-card reveal" data-accent="ochre">
+            <div>
+              <div class="demo-card-top">
+                <div class="demo-motif" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16" opacity="0.45"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <span class="pill-badge live">Lens Switcher</span>
+              </div>
+              <span class="demo-repo-slug">samwalrus/soft-bias-sd</span>
+              <h3>Soft Scientific Language Bias &amp; FACE Druggable Paths</h3>
+              <p>
+                Bridges ILP language bias, subjective interestingness, and FACE-style upstream drug-target paths across 1,520 human GO-CAM models and DGIdb v5 targets — allowing strong biological surprises to override priors cleanly.
+              </p>
+            </div>
+            <div>
+              <div class="metric-strip">
+                <span class="metric-chip">11 disease cohorts</span>
+                <span class="metric-chip">Alzheimer’s &amp; cancer replication</span>
+              </div>
+              <div class="card-links" style="margin-top:14px;">
+                <a class="card-link primary" href="https://samwalrus.github.io/soft-bias-sd/" target="_blank" rel="noopener">Live Lens Switcher ↗</a>
+                <a class="card-link" href="https://github.com/samwalrus/soft-bias-sd" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4: gocam-sd -->
+          <article class="demo-card reveal" data-accent="forest">
+            <div>
+              <div class="demo-card-top">
+                <div class="demo-motif" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="17" r="2.5"/><path d="M8.2 8.2 10.6 14.8M15.8 8.2 13.4 14.8M8.5 7h7"/></svg>
+                </div>
+                <span class="pill-badge live">23-Cohort Explorer</span>
+              </div>
+              <span class="demo-repo-slug">samwalrus/gocam-sd</span>
+              <h3>Calibrated Relational Subgroup Discovery over Human GO-CAMs</h3>
+              <p>
+                Pure-Python 7-table GO-CAM causal refinement benchmarked against GSEA, Flat-GO SEGS, and STRING v12 — compiling every discovered mechanistic sub-cohort simultaneously into executable Prolog and Logical English.
+              </p>
+            </div>
+            <div>
+              <div class="metric-strip">
+                <span class="metric-chip">4.3% empirical null FPR</span>
+                <span class="metric-chip">Unseen-donor OR = 4.27</span>
+              </div>
+              <div class="card-links" style="margin-top:14px;">
+                <a class="card-link primary" href="https://samwalrus.github.io/gocam-sd/" target="_blank" rel="noopener">Interactive Explorer ↗</a>
+                <a class="card-link" href="https://github.com/samwalrus/gocam-sd" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5: RelSQ / transformer_propositionalization -->
+          <article class="demo-card reveal" data-accent="teal">
+            <div>
+              <div class="demo-card-top">
+                <div class="demo-motif" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="4" width="7" height="6" rx="1.5"/><rect x="14" y="4" width="7" height="6" rx="1.5"/><rect x="8.5" y="14" width="7" height="6" rx="1.5"/><path d="M6.5 10v2l5.5 2m5.5-4v2L12 14"/></svg>
+                </div>
+                <span class="pill-badge live">Interactive Lab</span>
+              </div>
+              <span class="demo-repo-slug">samwalrus/transformer_propositionalization</span>
+              <h3>RelSQ: Schema-Masked Transformers &amp; GNNs for Prolog Rules</h3>
+              <p>
+                Neurosymbolic relational encoders over entity-indexed atomic witems that extract executable, variable-bound Prolog subgroup rules directly from multi-table relational databases — complete with a 65-page technical monograph.
+              </p>
+            </div>
+            <div>
+              <div class="metric-strip">
+                <span class="metric-chip">RelSQ-Transformer + R-GCN</span>
+                <span class="metric-chip">Prolog rule inspector</span>
+              </div>
+              <div class="card-links" style="margin-top:14px;">
+                <a class="card-link primary" href="https://samwalrus.github.io/transformer_propositionalization/" target="_blank" rel="noopener">Launch RelSQ Lab ↗</a>
+                <a class="card-link" href="https://github.com/samwalrus/transformer_propositionalization" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02. UK Dementia Research Institute (UK DRI) Spotlight
+         ==================================================================== -->
+    <section class="section section-dri" id="ukdri">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">02 / UK Dementia Research Institute · Cardiff University</div>
+            <h2 class="section-title">Neurodegeneration, causal genetics &amp; open pipelines</h2>
+            <p class="section-desc">
+              As a Postdoctoral Researcher in the Webber Lab at UK DRI Cardiff, I build reproducible computational workflows connecting human genetics, single-cell transcriptomics, symbolic AI, and functional CRISPRi validation for Parkinson’s and Alzheimer’s disease.
+            </p>
+          </div>
+        </div>
+
+        <div class="dri-grid">
+          <!-- UKDRI 1: sc_pd_ras_dop -->
+          <article class="dri-card reveal">
+            <div>
+              <div class="demo-card-top">
+                <span class="pill-badge live">Public Repo + Live Docs</span>
+                <span class="tag">Parkinson’s</span>
+              </div>
+              <h3>ParkinsonPathAI: Single-Cell RAS–Dopamine Symbolic Analysis</h3>
+              <span class="demo-repo-slug">UKDRI/sc_pd_ras_dop</span>
+              <p>
+                Analyzes 23,885 single nuclei from postmortem human ventral substantia nigra (control, Parkinson’s disease, and Incidental Lewy Body Disorder) using symbolic AI, descriptive rule induction, and literate Emacs Org-mode + Nextflow pipelines to characterize disease-associated cell states.
+              </p>
+            </div>
+            <div>
+              <div class="dri-tags" style="margin-bottom:14px;">
+                <span class="tag">scRNA-seq</span>
+                <span class="tag">Symbolic AI</span>
+                <span class="tag">Nextflow</span>
+                <span class="tag">Emacs Org-mode</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link primary" href="https://ukdri.github.io/sc_pd_ras_dop/overview.html" target="_blank" rel="noopener">Project Docs ↗</a>
+                <a class="card-link" href="https://github.com/UKDRI/sc_pd_ras_dop" target="_blank" rel="noopener">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- UKDRI 2: drug_mr -->
+          <article class="dri-card reveal">
+            <div>
+              <div class="demo-card-top">
+                <span class="pill-badge private" title="Requires UK DRI GitHub organization membership">UK DRI · Private Repo</span>
+                <span class="tag">Alzheimer’s</span>
+              </div>
+              <h3>Drug-Target Mendelian Randomisation &amp; Colocalisation</h3>
+              <span class="demo-repo-slug">UKDRI/drug_mr</span>
+              <p>
+                Reproducible Nextflow causal-inference workflow integrating brain cell-type cis-eQTLs (including microglia and CNS subtypes) with Alzheimer’s GWAS summary statistics — applying IVW, Wald ratio, weighted median, MR-Egger, colocalisation (<code>coloc</code>), and Steiger directionality to triangulate drug-induced expression shifts with genetic risk.
+              </p>
+            </div>
+            <div>
+              <div class="dri-tags" style="margin-bottom:14px;">
+                <span class="tag">Nextflow</span>
+                <span class="tag">Mendelian Randomisation</span>
+                <span class="tag">coloc / SuSiE</span>
+                <span class="tag">CNS cis-eQTL</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/UKDRI/drug_mr" target="_blank" rel="noopener">GitHub (UK DRI Access) ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- UKDRI 3: prj25116-crispri-analysis -->
+          <article class="dri-card reveal">
+            <div>
+              <div class="demo-card-top">
+                <span class="pill-badge private" title="Requires UK DRI GitHub organization membership">UK DRI · Private Repo</span>
+                <span class="tag">CRISPRi</span>
+              </div>
+              <h3>PRJ25116 Dual-sgRNA CRISPRi Perturbation Pipeline</h3>
+              <span class="demo-repo-slug">UKDRI/prj25116-crispri-analysis</span>
+              <p>
+                End-to-end literate bioinformatics workflow for CRISPR interference screening — covering raw read-structure discovery, R2 guide extraction, QC (FastQC/MultiQC), MAGeCK RRA/MLE hit scoring, Conda lockfiles, and cryptographic input provenance manifests connecting computational predictions to experimental perturbation screens.
+              </p>
+            </div>
+            <div>
+              <div class="dri-tags" style="margin-bottom:14px;">
+                <span class="tag">CRISPRi</span>
+                <span class="tag">MAGeCK</span>
+                <span class="tag">Bowtie2 / R</span>
+                <span class="tag">Provenance &amp; Conda</span>
+              </div>
+              <div class="card-links">
+                <a class="card-link" href="https://github.com/UKDRI/prj25116-crispri-analysis" target="_blank" rel="noopener">GitHub (UK DRI Access) ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="dri-highlight-banner reveal">
+          <div>
+            <h4>GPU-Accelerated Evolutionary Subgroup Discovery for Single-Cell Genomics</h4>
+            <p>
+              Beyond individual repositories, I designed a custom parallel genetic algorithm implemented with tensorised Boolean operations in PyTorch on Intel PVC GPUs — evolving diverse, non-redundant sets of interpretable logical cell-state rules with large-scale permutation control across dopaminergic neurons in Parkinson’s disease, aligned with UK DRI DataMap infrastructure.
+            </p>
+          </div>
+          <span class="pill-badge teal">PyTorch · Intel PVC GPU</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03. Open-Source & GitHub Archive (Filterable + Searchable)
+         ==================================================================== -->
+    <section class="section" id="repositories">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">03 / Open-Source Archive</div>
+            <h2 class="section-title">Selected GitHub repositories</h2>
+            <p class="section-desc">
+              Over a decade of public work spanning neurosymbolic machine learning, probabilistic logic programming, GWAS/Mendelian randomisation tools, and SWI-Prolog libraries.
+            </p>
+          </div>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-pills" id="repo-filters" role="group" aria-label="Filter repositories by category">
+            <button class="filter-pill active" data-filter="all" type="button">All Featured</button>
+            <button class="filter-pill" data-filter="neurosymbolic" type="button">Neurosymbolic &amp; Logic</button>
+            <button class="filter-pill" data-filter="genomics" type="button">Genomics &amp; Causal</button>
+            <button class="filter-pill" data-filter="prolog" type="button">Prolog Ecosystem</button>
+            <button class="filter-pill" data-filter="dri" type="button">UK DRI</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input class="search-input" id="repo-search" type="search" placeholder="Filter by keyword or language…" aria-label="Filter repositories" />
+          </div>
+        </div>
+
+        <div class="repo-grid" id="repo-grid" aria-live="polite"></div>
+
+        <div class="archive-footer">
+          <span id="repo-count-label">Showing featured repositories</span>
+          <a class="btn btn-secondary" href="https://github.com/samwalrus?tab=repositories" target="_blank" rel="noopener">
+            Browse all repositories on GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04. Published Research & Working Papers (with One-Click BibTeX)
+         ==================================================================== -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">04 / Published Research &amp; Preprints</div>
+            <h2 class="section-title">Peer-reviewed papers &amp; 2026 manuscripts</h2>
+            <p class="section-desc">
+              Spanning first-author bioinformatics &amp; inductive logic programming methods, large-scale birth-cohort genetics (<em>Nature Medicine</em>, <em>Nature Neuroscience</em>, <em>JCPP</em>), voice-capture digital health, and open 2026 statistical-genomics monographs.
+            </p>
+          </div>
+          <a class="btn btn-coral" href="https://scholar.google.com/citations?user=gHcC7dQAAAAJ&hl=en" target="_blank" rel="noopener">
+            Google Scholar Profile ↗
+          </a>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-pills" id="pub-filters" role="group" aria-label="Filter publications">
+            <button class="filter-pill active" data-pub-filter="all" type="button">All Works</button>
+            <button class="filter-pill" data-pub-filter="first" type="button">First Author</button>
+            <button class="filter-pill" data-pub-filter="peer" type="button">Peer-Reviewed</button>
+            <button class="filter-pill" data-pub-filter="preprint" type="button">2026 Manuscripts &amp; Demos</button>
+          </div>
+        </div>
+
+        <div class="pub-list" id="pub-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05. Career Arc, Teaching & Playing With Prolog
+         ==================================================================== -->
+    <section class="section" id="career">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">05 / Background, Teaching &amp; Craft</div>
+            <h2 class="section-title">Academic methods, industry scale &amp; mentoring</h2>
+            <p class="section-desc">
+              Combining academic methods invention, production pharma target-evaluation pipelines, ISO-27001 longitudinal birth-cohort genomics, and a soft spot for teaching logic programming.
+            </p>
+          </div>
+        </div>
+
+        <div class="tab-bar reveal" role="tablist" aria-label="Background sections">
+          <button class="tab-trigger active" role="tab" aria-selected="true" data-career-tab="exp" type="button">Career Timeline</button>
+          <button class="tab-trigger" role="tab" aria-selected="false" data-career-tab="teach" type="button">Teaching &amp; Playing With Prolog</button>
+          <button class="tab-trigger" role="tab" aria-selected="false" data-career-tab="edu" type="button">Education &amp; Technical Stack</button>
+        </div>
+
+        <!-- Tab 1: Experience Timeline -->
+        <div class="tab-pane active" id="career-exp" role="tabpanel">
+          <div class="timeline">
+            <article class="timeline-card current">
+              <div class="timeline-top">
+                <h3>Postdoctoral Researcher — Computational Genomics &amp; Causal AI</h3>
+                <span class="pill-badge live">Current · 18 mos</span>
+              </div>
+              <div class="timeline-org">UK Dementia Research Institute · Cardiff University (Webber Lab)</div>
+              <ul class="timeline-bullets">
+                <li>Lead developer of a neurosymbolic causal reasoning framework combining Mendelian randomisation, logic programming, machine learning, and biological knowledge graphs for dementia research.</li>
+                <li>Designed GPU-accelerated evolutionary subgroup discovery (PyTorch on Intel PVC GPUs) to uncover interpretable metabolic, iron-stress, and fibrotic cell states in Parkinson’s dopaminergic neurons.</li>
+                <li>Partnered with wet-lab collaborators on CRISPRi perturbation validation pipelines and contributed reusable open infrastructure aligned with the UK DRI DataMap platform.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-top">
+                <h3>Senior Genetic Bioinformatician / Data Scientist</h3>
+                <span class="pill-badge">Industry · 1 yr</span>
+              </div>
+              <div class="timeline-org">Novo Nordisk</div>
+              <ul class="timeline-bullets">
+                <li>Led development of a modular, industry-grade target-evaluation pipeline built with Nextflow (nf-core standards), HPC clusters, Singularity, and GitLab CI/CD Docker deployments via Artifactory.</li>
+                <li>Implemented statistical genetics modules for colocalisation (HyPrColoc), fine-mapping (SuSiE), rare-variant association (REGENIE), and Mendelian randomisation over tabix-indexed and SQL-linked GWAS resources.</li>
+                <li>Authored reproducible LinkML metadata schemas to guarantee interoperability across agile bioinformatics and data-engineering teams.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-top">
+                <h3>Genetic Bioinformatician — Large-Scale Cohort Genomics</h3>
+                <span class="pill-badge">Cohort Infrastructure · 5 yrs</span>
+              </div>
+              <div class="timeline-org">ALSPAC, University of Bristol</div>
+              <ul class="timeline-bullets">
+                <li>Core data-science team member supporting one of the world’s premier longitudinal birth cohorts — automating genomic extraction, QC, and reproducible bespoke dataset delivery for international collaborations.</li>
+                <li>Maintained secure ISO 27001 compliant research data infrastructure and co-authored high-impact publications across <em>Nature Medicine</em>, <em>Nature Neuroscience</em>, <em>JCPP</em>, and <em>LLCS</em>.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: Teaching & Playing With Prolog -->
+        <div class="tab-pane" id="career-teach" role="tabpanel">
+          <div class="teaching-grid">
+            <div class="prolog-channel-card">
+              <div>
+                <span class="pill-badge" style="background:rgba(255,255,255,0.12); color:#7ad3d7; margin-bottom:12px;">YouTube Channel · Logic Programming</span>
+                <h3>Playing With Prolog</h3>
+                <p style="margin-top:8px;">
+                  My long-running YouTube series dedicated to making Prolog accessible, practical, and genuinely fun — from building web apps in SWI-Prolog to probabilistic logic programming and interviews with pioneers of the language.
+                </p>
+              </div>
+
+              <div class="episode-list">
+                <div class="episode-chip">
+                  <strong>SWI-Prolog Web Framework Series</strong>
+                  HTML generation, HTTP handlers, sessions, styling &amp; serving apps purely in Prolog.
+                </div>
+                <div class="episode-chip">
+                  <strong>Probabilistic Logic Programming &amp; The Truel Standoff</strong>
+                  Modeling <em>The Good, The Bad and The Ugly</em> standoff with Dr. Fabrizio Riguzzi.
+                </div>
+                <div class="episode-chip">
+                  <strong>Community Talks &amp; Deep Dives</strong>
+                  Delimited continuations, train consists, and conversations with Jan Wielemaker &amp; Veronica Dahl.
+                </div>
+              </div>
+
+              <div class="card-links">
+                <a class="btn btn-coral" href="https://www.youtube.com/c/PlayingWithProlog" target="_blank" rel="noopener">
+                  Watch Playing With Prolog ↗
+                </a>
+                <a class="card-link" style="background:rgba(255,255,255,0.08); color:#fff; border-color:rgba(255,255,255,0.22);" href="https://github.com/samwalrus/machine_learning" target="_blank" rel="noopener">
+                  Prolog ML Repo ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="teaching-cards">
+              <div class="info-card">
+                <h4>MSc Bioinformatics Supervisor</h4>
+                <div class="sub">Cardiff University</div>
+                <p>Supervised MSc research on <em>Assessing Foundation Models and Sequence Design Methods for Protein–Carbohydrate Interactions</em>, mentoring on model evaluation, biological interpretation, and reproducible pipelines.</p>
+              </div>
+
+              <div class="info-card">
+                <h4>Guest Lecturer — MSc Health Data Science</h4>
+                <div class="sub">University of Bristol</div>
+                <p>Delivered lectures on causal inference in health data, interpreting high-dimensional biomedical models, and the limits of purely predictive black-box models in clinical practice.</p>
+              </div>
+
+              <div class="info-card">
+                <h4>Graduate Teaching Assistant (4 Years)</h4>
+                <div class="sub">Department of Informatics · King’s College London</div>
+                <p>Led tutorials, assessed coursework and exams, and supported undergraduates across logic and reasoning, discrete mathematics, software engineering, and programming practice.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Education & Technical Stack -->
+        <div class="tab-pane" id="career-edu" role="tabpanel">
+          <div class="edu-skills-grid">
+            <div class="teaching-cards">
+              <div class="info-card">
+                <h4>PhD in Bioinformatics</h4>
+                <div class="sub">King’s College London</div>
+                <p>Logic programming, interpretable machine learning, biological knowledge representation, and genetic-algorithm-based subgroup discovery (two first-author publications).</p>
+              </div>
+
+              <div class="info-card">
+                <h4>MSc Advanced Computing: Machine Learning &amp; Data Mining</h4>
+                <div class="sub">University of Bristol</div>
+                <p>Completed part-time alongside full-time research employment at ALSPAC, specialising in machine learning, data mining, and statistical computation.</p>
+              </div>
+
+              <div class="info-card">
+                <h4>BSc Computer Science (First Class Honours)</h4>
+                <div class="sub">Bournemouth University</div>
+                <p>Software systems, networks, web-based applications, and computational infrastructure.</p>
+              </div>
+
+              <div class="info-card">
+                <h4>Specialist Training</h4>
+                <div class="sub">Wellcome Sanger Institute (2019) &middot; University of Bristol (2018)</div>
+                <p>Genetic Analysis of Population-Based Association Studies (Wellcome Sanger), Genetic Epidemiology (Bristol), systems biology, network analysis, and microbiome science.</p>
+              </div>
+            </div>
+
+            <div>
+              <div class="skill-group">
+                <h4>Languages &amp; Scientific Computing</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">R (tidyverse / data.table)</span>
+                  <span class="skill-tag">SWI-Prolog &amp; s(CASP)</span>
+                  <span class="skill-tag">Bash</span>
+                  <span class="skill-tag">JavaScript / HTML</span>
+                  <span class="skill-tag">Java</span>
+                  <span class="skill-tag">PyTorch (GPU)</span>
+                  <span class="skill-tag">Seurat &amp; gseapy</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Causal Genomics &amp; Bioinformatics Methods</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Single-Cell RNA-seq</span>
+                  <span class="skill-tag">Mendelian Randomisation</span>
+                  <span class="skill-tag">HyPrColoc &amp; coloc</span>
+                  <span class="skill-tag">SuSiE Fine-Mapping</span>
+                  <span class="skill-tag">REGENIE</span>
+                  <span class="skill-tag">CRISPRi / MAGeCK</span>
+                  <span class="skill-tag">GO-CAM &amp; Reactome</span>
+                  <span class="skill-tag">Subgroup Discovery &amp; ILP</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4>Scalable Pipelines &amp; Research Infrastructure</h4>
+                <div class="skill-tags">
+                  <span class="skill-tag">Nextflow (nf-core)</span>
+                  <span class="skill-tag">Slurm / HPC</span>
+                  <span class="skill-tag">Docker &amp; Singularity</span>
+                  <span class="skill-tag">GitLab CI/CD</span>
+                  <span class="skill-tag">LinkML Schemas</span>
+                  <span class="skill-tag">Tabix &amp; SQL Genomics</span>
+                  <span class="skill-tag">ISO 27001 Stewardship</span>
+                  <span class="skill-tag">Emacs Org-mode Literate Flows</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06. Beyond the Lab — Ireland Video, Instagram & Walrus Lore
+         ==================================================================== -->
+    <section class="section section-personal" id="personal">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <div class="section-kicker">06 / Beyond the Lab</div>
+            <h2 class="section-title">Trails, cameras, Prolog &amp; walruses</h2>
+            <p class="section-desc">
+              When I’m not wrestling with single-cell matrices or proving causal assumptions in Prolog, you’ll find me hiking outdoors, sharing photos on Instagram, or happily grabbing a beer to talk science, basset hounds, and walruses.
+            </p>
+          </div>
+        </div>
+
+        <div class="personal-grid">
+          <!-- Highlighted YouTube Video: Ireland September 2026 -->
+          <article class="video-showcase reveal">
+            <div class="video-frame-wrap" id="ireland-video-container">
+              <button class="video-poster-btn" id="ireland-play-btn" type="button" aria-label="Play Ireland September 2026 video on YouTube">
+                <img
+                  class="video-poster-img"
+                  id="ireland-poster"
+                  src="https://i.ytimg.com/vi/JM964iJjy_A/maxresdefault.jpg"
+                  alt="Video thumbnail for Ireland September 2026 by Sam Neaves"
+                  loading="lazy"
+                />
+                <div class="video-poster-scrim">
+                  <div class="play-medallion" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7Z"/></svg>
+                  </div>
+                  <span class="play-caption">Click to play · Ireland September 2026</span>
+                </div>
+              </button>
+            </div>
+            <div class="video-meta">
+              <div class="demo-card-top">
+                <span class="pill-badge first">Featured Personal Film</span>
+                <span class="tag">YouTube · @SamNeaves</span>
+              </div>
+              <h3>Ireland September 2026</h3>
+              <p>
+                A highlight reel from travelling and exploring Ireland in September 2026 — coastal views, open roads, and time well away from the terminal.
+              </p>
+              <div class="card-links" style="margin-top:4px;">
+                <a class="card-link primary" href="https://www.youtube.com/watch?v=JM964iJjy_A" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+                <a class="card-link" href="https://www.youtube.com/c/PlayingWithProlog" target="_blank" rel="noopener">Playing With Prolog Channel ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sidebar: Instagram + Interactive Walrus Corner -->
+          <div class="personal-sidebar">
+            <article class="insta-card reveal">
+              <div class="insta-header">
+                <span class="insta-badge">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                  @tulip_walrus
+                </span>
+                <span class="pill-badge">Instagram</span>
+              </div>
+              <h3>Snapshots from the outdoors &amp; everyday life</h3>
+              <p>
+                Follow along on Instagram for hikes, travels, visual odds and ends, and occasional appearances of nature’s finest whiskered creatures.
+              </p>
+              <div class="card-links">
+                <a class="card-link primary" href="https://www.instagram.com/tulip_walrus/" target="_blank" rel="noopener">Visit @tulip_walrus ↗</a>
+              </div>
+            </article>
+
+            <!-- Interactive Walrus Homage (Nodding to the 2020 website's Walruses section!) -->
+            <article class="walrus-card reveal">
+              <div class="demo-card-top">
+                <span class="pill-badge teal">Est. 2020 · Site Tradition</span>
+                <span class="tag" id="walrus-counter">0 boops</span>
+              </div>
+
+              <div class="walrus-stage">
+                <button class="walrus-btn" id="walrus-mascot" type="button" aria-label="Tap the walrus for a new dispatch">
+                  <svg width="72" height="72" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                    <!-- Body -->
+                    <ellipse cx="40" cy="54" rx="26" ry="18" fill="#6F868C"/>
+                    <!-- Head -->
+                    <ellipse cx="40" cy="34" rx="20" ry="17" fill="#7E979D"/>
+                    <!-- Eyes -->
+                    <circle cx="32.5" cy="29" r="2.7" fill="#16191C"/>
+                    <circle cx="47.5" cy="29" r="2.7" fill="#16191C"/>
+                    <circle cx="33.4" cy="28" r="0.9" fill="#FFF"/>
+                    <circle cx="48.4" cy="28" r="0.9" fill="#FFF"/>
+                    <!-- Whisker pads -->
+                    <ellipse cx="33.5" cy="40" rx="8.5" ry="6" fill="#B9C7C9"/>
+                    <ellipse cx="46.5" cy="40" rx="8.5" ry="6" fill="#B9C7C9"/>
+                    <!-- Whiskers -->
+                    <path d="M27 39 L16 37 M27 41.5 L15 43 M53 39 L64 37 M53 41.5 L65 43" stroke="#16191C" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/>
+                    <!-- Tusks -->
+                    <path d="M31 44 L29 61 C28.8 63 32.2 63.2 32.8 61 L35 44.5 Z" fill="#FDFBF7" stroke="#DDD6C7" stroke-width="0.8"/>
+                    <path d="M49 44 L51 61 C51.2 63 47.8 63.2 47.2 61 L45 44.5 Z" fill="#FDFBF7" stroke="#DDD6C7" stroke-width="0.8"/>
+                    <!-- Nose -->
+                    <ellipse cx="40" cy="36.5" rx="3.4" ry="2.4" fill="#C8523A"/>
+                    <!-- Tiny scholarly glasses accent -->
+                    <circle cx="32.5" cy="29" r="5.5" stroke="#16191C" stroke-width="1.4" opacity="0.5"/>
+                    <circle cx="47.5" cy="29" r="5.5" stroke="#16191C" stroke-width="1.4" opacity="0.5"/>
+                    <path d="M38 29h4" stroke="#16191C" stroke-width="1.4" opacity="0.5"/>
+                  </svg>
+                </button>
+
+                <div class="walrus-bubble" id="walrus-bubble" aria-live="polite">
+                  <strong>The Walrus Dispatch</strong>
+                  Tap the walrus! My 2020 Org-mode site had a live Round Island walrus cam — since that stream retired, this scholarly walrus carries the torch.
+                </div>
+              </div>
+
+              <div style="font-size:0.84rem; color:var(--ink-secondary);">
+                Always happy to collaborate, talk neurosymbolic bioinformatics, or grab a coffee / beer.
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       Footer & Colophon
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Dr. Samuel R. Neaves</h3>
+          <p>
+            Computational Genomics Scientist · Bioinformatics Methods · Neurosymbolic &amp; Causal AI. Based in Cardiff &amp; Bristol, UK.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <button type="button" data-copy="sam.neaves@gmail.com">sam.neaves@gmail.com (Copy)</button>
+          <a href="https://github.com/samwalrus" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=gHcC7dQAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://orcid.org/0000-0002-4064-3794" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://www.youtube.com/c/PlayingWithProlog" target="_blank" rel="noopener">Playing With Prolog</a>
+          <a href="https://www.instagram.com/tulip_walrus/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+
+      <div class="colophon">
+        <span>© <span id="year-now">2026</span> Samuel R. Neaves · ORCID 0000-0002-4064-3794</span>
+        <span>Hand-crafted static HTML/CSS/JS · Zero tracking · Press ⌘K to jump</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command Palette Modal -->
+  <div class="cmd-backdrop" id="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Quick navigation palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input class="cmd-input" id="cmd-input" type="text" placeholder="Jump to section, live demo, UK DRI repo, or action…" autocomplete="off" />
+        <button class="icon-btn" id="cmd-close" type="button" style="height:28px; padding:0 8px; font-size:0.72rem;">Esc</button>
+      </div>
+      <div class="cmd-list" id="cmd-list"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
