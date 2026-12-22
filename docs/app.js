@@ -429,10 +429,10 @@
   const WALRUS_DISPATCHES = [
     "My 2020 Org-mode site had a live Round Island walrus cam — since that stream retired, this scholarly walrus carries the torch.",
     "Fun fact: Walruses have 400–700 hypersensitive vibrissae (whiskers) capable of distinguishing objects the size of a grain of rice in pitch-black water — nature’s original fine-mapping tool.",
-    "Prolog wisdom: ?- likes(sam, X).  X = walruses ;  X = basset_hounds ;  X = interpretable_science ;  X = hiking_in_ireland.",
+    "Prolog wisdom: ?- likes(sam, X).  X = walruses ;  X = gaston_the_basset_hound ;  X = interpretable_science ;  X = hiking_in_ireland.",
     "Why send gigabytes of data to a tiny script when you can send a tiny Prolog program to the data? (See: Reactome Pengine, Bioinformatics 2018.)",
     "Walruses can slow their heartbeat to dive for 30 minutes straight — slightly calmer than waiting for a Slurm HPC job array to clear the queue.",
-    "Always happy to grab a coffee or beer and talk causal genomics, subgroup discovery, Emacs Org-mode, or basset hounds."
+    "Always happy to grab a coffee or beer and talk causal genomics, subgroup discovery, Emacs Org-mode, or Gaston."
   ];
 
   /* ------------------------------------------------------------------------
