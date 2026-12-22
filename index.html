@@ -54,6 +54,7 @@
         "alternateName": ["Sam Neaves", "Samuel Neaves", "Dr Samuel Neaves", "samwalrus"],
         "honorificPrefix": "Dr",
         "url": "https://samwalrus.github.io/website/",
+        "image": "https://samwalrus.github.io/website/sam-portrait.jpg",
         "email": "mailto:sam.neaves@gmail.com",
         "identifier": "https://orcid.org/0000-0002-4064-3794",
         "jobTitle": "Computational Genomics Scientist & Postdoctoral Researcher",
@@ -151,9 +152,17 @@
 
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            Dr. Samuel R. Neaves &middot; Computational Genomics &amp; AI
+          <div class="hero-byline">
+            <button class="hero-avatar-btn" type="button" data-open-lightbox aria-label="View full coastal portrait of Sam Neaves and his basset hound">
+              <img class="hero-avatar" src="sam-avatar.jpg" alt="Sam Neaves with his basset hound on a coastal headland" width="56" height="56" />
+            </button>
+            <div>
+              <div class="eyebrow">
+                <span class="status-dot" aria-hidden="true"></span>
+                Dr. Samuel R. Neaves &middot; Computational Genomics &amp; AI
+              </div>
+              <div class="hero-byline-sub">Postdoctoral Researcher · UK DRI at Cardiff University</div>
+            </div>
           </div>
 
           <h1 class="hero-title">
@@ -933,43 +942,42 @@
         </div>
 
         <div class="personal-grid">
-          <!-- Highlighted YouTube Video: Ireland September 2026 -->
-          <article class="video-showcase reveal">
-            <div class="video-frame-wrap" id="ireland-video-container">
-              <button class="video-poster-btn" id="ireland-play-btn" type="button" aria-label="Play Ireland September 2026 video on YouTube">
-                <img
-                  class="video-poster-img"
-                  id="ireland-poster"
-                  src="https://i.ytimg.com/vi/JM964iJjy_A/maxresdefault.jpg"
-                  alt="Video thumbnail for Ireland September 2026 by Sam Neaves"
-                  loading="lazy"
-                />
-                <div class="video-poster-scrim">
-                  <div class="play-medallion" aria-hidden="true">
-                    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7Z"/></svg>
+          <!-- Left Column: Featured Video + Instagram -->
+          <div class="personal-col">
+            <article class="video-showcase reveal">
+              <div class="video-frame-wrap" id="ireland-video-container">
+                <button class="video-poster-btn" id="ireland-play-btn" type="button" aria-label="Play Ireland September 2026 video on YouTube">
+                  <img
+                    class="video-poster-img"
+                    id="ireland-poster"
+                    src="https://i.ytimg.com/vi/JM964iJjy_A/maxresdefault.jpg"
+                    alt="Video thumbnail for Ireland September 2026 by Sam Neaves"
+                    loading="lazy"
+                  />
+                  <div class="video-poster-scrim">
+                    <div class="play-medallion" aria-hidden="true">
+                      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7Z"/></svg>
+                    </div>
+                    <span class="play-caption">Click to play · Ireland September 2026</span>
                   </div>
-                  <span class="play-caption">Click to play · Ireland September 2026</span>
+                </button>
+              </div>
+              <div class="video-meta">
+                <div class="demo-card-top">
+                  <span class="pill-badge first">Featured Personal Film</span>
+                  <span class="tag">YouTube · @SamNeaves</span>
                 </div>
-              </button>
-            </div>
-            <div class="video-meta">
-              <div class="demo-card-top">
-                <span class="pill-badge first">Featured Personal Film</span>
-                <span class="tag">YouTube · @SamNeaves</span>
+                <h3>Ireland September 2026</h3>
+                <p>
+                  A highlight reel from travelling and exploring Ireland in September 2026 — coastal views, open roads, and time well away from the terminal.
+                </p>
+                <div class="card-links" style="margin-top:4px;">
+                  <a class="card-link primary" href="https://www.youtube.com/watch?v=JM964iJjy_A" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+                  <a class="card-link" href="https://www.youtube.com/c/PlayingWithProlog" target="_blank" rel="noopener">Playing With Prolog Channel ↗</a>
+                </div>
               </div>
-              <h3>Ireland September 2026</h3>
-              <p>
-                A highlight reel from travelling and exploring Ireland in September 2026 — coastal views, open roads, and time well away from the terminal.
-              </p>
-              <div class="card-links" style="margin-top:4px;">
-                <a class="card-link primary" href="https://www.youtube.com/watch?v=JM964iJjy_A" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-                <a class="card-link" href="https://www.youtube.com/c/PlayingWithProlog" target="_blank" rel="noopener">Playing With Prolog Channel ↗</a>
-              </div>
-            </div>
-          </article>
+            </article>
 
-          <!-- Sidebar: Instagram + Interactive Walrus Corner -->
-          <div class="personal-sidebar">
             <article class="insta-card reveal">
               <div class="insta-header">
                 <span class="insta-badge">
@@ -986,6 +994,27 @@
                 <a class="card-link primary" href="https://www.instagram.com/tulip_walrus/" target="_blank" rel="noopener">Visit @tulip_walrus ↗</a>
               </div>
             </article>
+          </div>
+
+          <!-- Right Column: Coastal Portrait + Interactive Walrus Corner -->
+          <div class="personal-col">
+            <figure class="portrait-card reveal" style="margin:0;">
+              <button class="portrait-trigger" type="button" data-open-lightbox aria-label="Enlarge portrait of Sam Neaves and his basset hound on the coast">
+                <img
+                  class="portrait-img"
+                  src="sam-portrait.jpg"
+                  alt="Sam Neaves kneeling on a grassy Atlantic coastal headland beside his basset hound"
+                  width="768"
+                  height="580"
+                  loading="lazy"
+                />
+                <span class="portrait-zoom-hint">Click to enlarge ↗</span>
+              </button>
+              <figcaption class="portrait-caption">
+                <p>Coastal trail break with the basset hound — trading single-cell matrices for sea air.</p>
+                <span class="pill-badge teal">Outdoors</span>
+              </figcaption>
+            </figure>
 
             <!-- Interactive Walrus Homage (Nodding to the 2020 website's Walruses section!) -->
             <article class="walrus-card reveal">
@@ -1079,6 +1108,17 @@
       </div>
       <div class="cmd-list" id="cmd-list"></div>
     </div>
+  </div>
+
+  <!-- Portrait Lightbox Modal -->
+  <div class="lightbox-backdrop" id="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Full portrait photo">
+    <figure class="lightbox-figure">
+      <img src="sam-portrait.jpg" alt="Sam Neaves with his basset hound on an Atlantic coastal headland" />
+      <figcaption class="lightbox-bar">
+        <span>Sam Neaves &amp; basset hound on the coastal trail</span>
+        <button class="icon-btn" id="lightbox-close" type="button" style="height:30px; padding:0 12px; font-size:0.75rem;">Close (Esc)</button>
+      </figcaption>
+    </figure>
   </div>
 
   <!-- Toast Notification -->

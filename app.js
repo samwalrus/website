@@ -1143,13 +1143,37 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+     12b. Portrait Lightbox Modal
+     ------------------------------------------------------------------------ */
+  const lbBackdrop = document.getElementById("lightbox-backdrop");
+  const lbClose = document.getElementById("lightbox-close");
+
+  function openLightbox() {
+    if (lbBackdrop) lbBackdrop.classList.add("open");
+  }
+  function closeLightbox() {
+    if (lbBackdrop) lbBackdrop.classList.remove("open");
+  }
+
+  document.querySelectorAll("[data-open-lightbox]").forEach((btn) => {
+    btn.addEventListener("click", openLightbox);
+  });
+  if (lbClose) lbClose.addEventListener("click", closeLightbox);
+  if (lbBackdrop) {
+    lbBackdrop.addEventListener("click", (e) => {
+      if (e.target === lbBackdrop) closeLightbox();
+    });
+  }
+
   document.addEventListener("keydown", (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       if (cmdBackdrop && cmdBackdrop.classList.contains("open")) closeCmd();
       else openCmd();
-    } else if (e.key === "Escape" && cmdBackdrop && cmdBackdrop.classList.contains("open")) {
-      closeCmd();
+    } else if (e.key === "Escape") {
+      if (cmdBackdrop && cmdBackdrop.classList.contains("open")) closeCmd();
+      if (lbBackdrop && lbBackdrop.classList.contains("open")) closeLightbox();
     }
   });
 
